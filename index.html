@@ -5,8 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090811">
-  <meta name="description" content="EddPorts — Game ports, adaptations and projects.">
-  <title>EddPorts | Games deserve more platforms</title>
+  <meta name="description" content="EddPorts: adaptaciones y proyectos independientes de videojuegos.">
+  <title>EddPorts | Los juegos merecen más plataformas</title>
 
   <style>
     * {
@@ -44,6 +44,10 @@
       text-decoration: none;
       margin-left: 20px;
       font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #c6a8ff;
     }
 
     .hero {
@@ -87,6 +91,12 @@
       text-decoration: none;
       border-radius: 8px;
       font-weight: 700;
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: #ad83ff;
+      transform: translateY(-2px);
     }
 
     section {
@@ -101,6 +111,7 @@
     .section-description {
       color: #928ba5;
       margin-bottom: 30px;
+      line-height: 1.7;
     }
 
     .projects {
@@ -149,6 +160,25 @@
       color: #777087;
       font-size: 13px;
     }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 20px 6%;
+      }
+
+      nav a {
+        margin-left: 10px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 90px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
   </style>
 </head>
 
@@ -156,61 +186,66 @@
   <header>
     <div class="logo">Edd<span>Ports</span></div>
     <nav>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#about">Nosotros</a>
     </nav>
   </header>
 
   <main>
     <div class="hero">
-      <div class="tag">Independent game porting</div>
-      <h1>Games deserve<br><span>more platforms.</span></h1>
+      <div class="tag">Adaptación independiente de videojuegos</div>
+
+      <h1>Los juegos merecen<br><span>más plataformas.</span></h1>
+
       <p>
-        Exploring new ways to experience games.
-        Ports, adaptations and experiments by EddPorts.
+        Exploramos nuevas formas de disfrutar videojuegos.
+        Adaptaciones, proyectos y experimentos creados por EddPorts.
       </p>
-      <a class="button" href="#projects">Explore projects</a>
+
+      <a class="button" href="#projects">Explorar proyectos</a>
     </div>
 
     <section id="projects">
-      <h2 class="section-title">Featured projects</h2>
+      <h2 class="section-title">Proyectos destacados</h2>
+
       <p class="section-description">
-        Projects, ports and experiments from EddPorts.
+        Adaptaciones, proyectos y experimentos de EddPorts.
       </p>
 
       <div class="projects">
         <article class="project">
-          <span class="status">WORKING BUILD</span>
-          <h3>Undertale iOS</h3>
+          <span class="status">VERSIÓN FUNCIONAL</span>
+          <h3>Undertale para iOS</h3>
           <p>
-            An experimental iOS adaptation of Undertale.
-            Built with Butterscotch and SDL3.
+            Una adaptación experimental de Undertale para iOS,
+            construida con Butterscotch y SDL3.
           </p>
         </article>
 
         <article class="project">
-          <span class="status">COMING SOON</span>
-          <h3>Future projects</h3>
+          <span class="status">PRÓXIMAMENTE</span>
+          <h3>Futuros proyectos</h3>
           <p>
-            More experiments and game adaptations
-            are on the way.
+            Nuevos experimentos y adaptaciones de videojuegos
+            están en camino.
           </p>
         </article>
       </div>
     </section>
 
     <section id="about">
-      <h2 class="section-title">About EddPorts</h2>
+      <h2 class="section-title">Sobre EddPorts</h2>
+
       <p class="section-description">
-        EddPorts is an independent project focused on
-        game porting, experimentation and making games
-        accessible on more platforms.
+        EddPorts es un proyecto independiente dedicado a la
+        adaptación de videojuegos, la experimentación y la
+        exploración de nuevas plataformas.
       </p>
     </section>
   </main>
 
   <footer>
-    © 2026 EddPorts. Independent projects.
+    © 2026 EddPorts. Proyectos independientes.
   </footer>
 </body>
 </html>
