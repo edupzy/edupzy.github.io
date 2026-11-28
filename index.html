@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090811">
+  <meta name="description" content="EddPorts — Game ports, adaptations and projects.">
+  <title>EddPorts | Games deserve more platforms</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #090811;
+      color: #f5f2ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #252033;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #a879ff;
+    }
+
+    nav a {
+      color: #aaa3bd;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 470px;
+      padding: 110px 8% 90px;
+      background: radial-gradient(ellipse at 50% 20%, #342052 0%, #090811 65%);
+      text-align: center;
+    }
+
+    .tag {
+      color: #c6a8ff;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(48px, 10vw, 82px);
+      margin: 22px 0;
+      letter-spacing: -4px;
+    }
+
+    h1 span {
+      color: #a879ff;
+    }
+
+    .hero p {
+      color: #aaa3bd;
+      font-size: 17px;
+      line-height: 1.7;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 25px;
+      background: #9861f5;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .section-description {
+      color: #928ba5;
+      margin-bottom: 30px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #13111d;
+      border: 1px solid #29233a;
+      border-radius: 13px;
+      padding: 25px;
+      transition: .2s;
+    }
+
+    .project:hover {
+      border-color: #9861f5;
+      transform: translateY(-4px);
+    }
+
+    .project h3 {
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      color: #aaa3bd;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-block;
+      color: #c6a8ff;
+      background: #291b40;
+      padding: 6px 10px;
+      border-radius: 5px;
+      font-size: 11px;
+      margin-bottom: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #252033;
+      color: #777087;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">Edd<span>Ports</span></div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="tag">Independent game porting</div>
+      <h1>Games deserve<br><span>more platforms.</span></h1>
+      <p>
+        Exploring new ways to experience games.
+        Ports, adaptations and experiments by EddPorts.
+      </p>
+      <a class="button" href="#projects">Explore projects</a>
+    </div>
+
+    <section id="projects">
+      <h2 class="section-title">Featured projects</h2>
+      <p class="section-description">
+        Projects, ports and experiments from EddPorts.
+      </p>
+
+      <div class="projects">
+        <article class="project">
+          <span class="status">WORKING BUILD</span>
+          <h3>Undertale iOS</h3>
+          <p>
+            An experimental iOS adaptation of Undertale.
+            Built with Butterscotch and SDL3.
+          </p>
+        </article>
+
+        <article class="project">
+          <span class="status">COMING SOON</span>
+          <h3>Future projects</h3>
+          <p>
+            More experiments and game adaptations
+            are on the way.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About EddPorts</h2>
+      <p class="section-description">
+        EddPorts is an independent project focused on
+        game porting, experimentation and making games
+        accessible on more platforms.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 EddPorts. Independent projects.
+  </footer>
+</body>
+</html>
